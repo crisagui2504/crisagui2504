@@ -26,3 +26,7 @@ Me gusta convertir datos desordenados en respuestas: los extraigo, los limpio, l
 
 Validé datos contables contra su fuente, di seguimiento a casos en CRM y controlé inventario e-commerce.
 De ahí viene mi obsesión por la **calidad del dato**.
+
+#### 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-aguilar-datos)
